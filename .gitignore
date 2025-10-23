@@ -1,0 +1,19 @@
+# Compiled and build outputs
+bin/
+out/
+build/
+target/
+*.class
+
+# Packaged binaries (keep source; skip app JAR)
+TShirtProfitApp.jar
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
